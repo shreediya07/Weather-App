@@ -39,8 +39,7 @@ A responsive weather dashboard built with React, Vite, React Router and the Open
    npm run dev
    ```
 
-8. Open the local URL printed in the terminal (usually http://localhost:5173).
-
+8. Open the local URL printed in the terminal (usually https://my-firebase-project-3cd5f.web.app/contact)
 ## Important notes
 
 - The project ZIP intentionally does not contain a personal API key. You must add your own key.
